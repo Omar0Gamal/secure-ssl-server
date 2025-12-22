@@ -5,6 +5,25 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.2] - 2025-12-22
+
+### Added
+
+- Project setup improvements ([#3](https://github.com/Omar0Gamal/secure-ssl-server/pull/3))
+- New contributor: @dependabot[bot] ([#8](https://github.com/Omar0Gamal/secure-ssl-server/pull/8))
+
+### Changed
+
+- Bump codecov/codecov-action from 3 to 5 ([#8](https://github.com/Omar0Gamal/secure-ssl-server/pull/8))
+- Bump actions/github-script from 7 to 8 ([#7](https://github.com/Omar0Gamal/secure-ssl-server/pull/7))
+- Bump actions/setup-node from 4 to 6 ([#6](https://github.com/Omar0Gamal/secure-ssl-server/pull/6))
+- Bump actions/checkout from 4 to 5 ([#5](https://github.com/Omar0Gamal/secure-ssl-server/pull/5))
+- Bump actions/stale from 9 to 10 ([#4](https://github.com/Omar0Gamal/secure-ssl-server/pull/4))
+- Fix security vulnerabilities in package-lock.json ([#9](https://github.com/Omar0Gamal/secure-ssl-server/pull/9))
+- Bump the dependencies group with 3 updates ([#10](https://github.com/Omar0Gamal/secure-ssl-server/pull/10))
+- Bump the dependencies group with 2 updates ([#12](https://github.com/Omar0Gamal/secure-ssl-server/pull/12))
+- Bump actions/checkout from 5 to 6 ([#11](https://github.com/Omar0Gamal/secure-ssl-server/pull/11))
+
 ## [2.0.1] - 2025-11-19
 
 ### Changed
